@@ -18,3 +18,4 @@ def write_todos(todos_arg, filepath=FILEPATH):
 print(type(__name__))
 if __name__ == "__main__":
     print("Привіт вам з функцій!")
+
